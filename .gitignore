@@ -1,0 +1,14 @@
+# Secrets
+.env
+nyuu-config.json
+
+# Build Artifacts
+build/
+nzbs/
+
+# Nix
+.direnv/
+result
+
+# System
+.DS_Store

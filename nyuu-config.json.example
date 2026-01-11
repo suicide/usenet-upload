@@ -1,0 +1,9 @@
+{
+  "host": "news.provider.com",
+  "port": 563,
+  "ssl": true,
+  "user": "your_username",
+  "password": "your_password",
+  "connections": 4,
+  "from": "Your Name <you@example.com>"
+}
